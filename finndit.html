@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Dipanjan Portfolio</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: iPortfolio
+  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
+  * Updated: Jun 29 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+<style>
+    :root {
+      --ink: #0f1117;
+      --ink-soft: #3a3f4a;
+      --cream: #f7f4ef;
+      --gold: #c8922a;
+      --gold-light: #e8b84b;
+      --teal: #1a6b6b;
+      --teal-light: #2a9090;
+      --white: #ffffff;
+      --card-bg: #ffffff;
+      --border: #e2ddd6;
+      --shadow: 0 4px 24px rgba(15,17,23,0.08);
+      --shadow-hover: 0 12px 40px rgba(15,17,23,0.16);
+      --font-display: 'DM Serif Display', Georgia, serif;
+      --font-body: 'DM Sans', system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--ink);
+      background: var(--cream);
+    }
+
+    /* ── HEADER ── */
+    #header {
+      background: var(--ink) !important;
+      border-right: none;
+    }
+
+    #header .profile-img img {
+      border: 3px solid var(--gold);
+      box-shadow: 0 0 0 6px rgba(200,146,42,0.15);
+    }
+
+    #header .sitename {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      letter-spacing: 0.05em;
+      color: var(--white);
+    }
+
+    .social-links a {
+      background: rgba(200,146,42,0.15) !important;
+      color: var(--gold-light) !important;
+      border: 1px solid rgba(200,146,42,0.3);
+    }
+
+    .social-links a:hover {
+      background: var(--gold) !important;
+      color: var(--ink) !important;
+    }
+
+    /* ── PAGE TITLE ── */
+    .page-title {
+      background: var(--ink) !important;
+    }
+
+    .page-title h1 {
+      color: var(--gold-light) !important;
+      font-family: var(--font-display);
+    }
+
+    /* ── SECTION HEADER ── */
+    .section-header {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      color: var(--ink);
+      position: relative;
+      display: inline-block;
+      padding-bottom: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-header::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 48px;
+      height: 4px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    /* ── EXPERIENCE CARDS ── */
+    .experience-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem 2rem;
+      transition: all 0.25s;
+      box-shadow: var(--shadow);
+    }
+
+    .experience-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+
+    .card-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      color: var(--ink);
+      margin: 0 0 0.75rem 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .badge.bg-primary {
+      background-color: var(--gold) !important;
+      color: var(--ink) !important;
+      border: none;
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      padding: 0.4rem 0.75rem;
+      margin-right: 0.75rem;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .card-subtitle {
+      color: var(--ink-soft);
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin: 0 0 1rem 0;
+      font-style: italic;
+    }
+
+    .bullet-list {
+      margin: 0;
+      padding-left: 1.5rem;
+      list-style: none;
+    }
+
+    .bullet-list li {
+      position: relative;
+      margin-bottom: 0.5rem;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+
+    .bullet-list li::before {
+      content: '';
+      position: absolute;
+      left: -1.25rem;
+      top: 0.7rem;
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--ink) !important;
+      border-top: 1px solid rgba(200,146,42,0.2);
+    }
+
+    footer p, footer a {
+      color: rgba(255,255,255,0.5) !important;
+      font-size: 0.82rem;
+    }
+
+    footer a:hover {
+      color: var(--gold-light) !important;
+    }
+
+    /* ── SCROLL TOP ── */
+    #scroll-top {
+      background: var(--gold) !important;
+      color: var(--ink) !important;
+    }
+  </style>
+
+</head>
+
+<body class="starter-page-page">
+
+  <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="profile-img">
+      <img src="assets/img/p.png" alt="" class="img-fluid rounded-circle">
+    </div>
+
+    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+      <!-- Uncomment the line below if you also wish to use an image logo -->
+      <!-- <img src="assets/img/logo.png" alt=""> -->
+      <h1 class="sitename">Dipanjan Karmakar</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <!-- <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+      <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="google-plus"><i class="bi bi-skype"></i></a> -->
+      <a href="https://www.linkedin.com/in/onlinedipanjan" class="linkedin"><i class="bi bi-linkedin"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html"><i class="bi bi-house navicon"></i>Home</a></li>
+        <!-- <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
+        <li class="dropdown"><a href="#"><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span> <i
+              class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+            <li><a href="#">Dropdown 1</a></li>
+            <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i
+                  class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="#">Deep Dropdown 1</a></li>
+                <li><a href="#">Deep Dropdown 2</a></li>
+                <li><a href="#">Deep Dropdown 3</a></li>
+                <li><a href="#">Deep Dropdown 4</a></li>
+                <li><a href="#">Deep Dropdown 5</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Dropdown 2</a></li>
+            <li><a href="#">Dropdown 3</a></li>
+            <li><a href="#">Dropdown 4</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+      </ul> -->
+    </nav>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Trycyfer Technologies Pvt. Ltd, Mohali, Punjab</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <!-- <li><a href="index.html">Home</a></li> -->
+            <!-- <li class="current">Starter Page</li> -->
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Starter Section Section -->
+    <section id="starter-section" class="starter-section section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <!-- <h2>Starter Section</h2> -->
+        <!-- <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p> -->
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up">
+        <!-- <p>Use this page as a starter for your own custom pages.</p>-->
+<section id="experience" class="experience section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="section-header">Trycyfer Technologies Pvt. Ltd, Mohali, Punjab</h2>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <div class="col-lg-12" data-aos="fade-up">
+            <div class="experience-card">
+              <h3 class="card-title">
+                <span class="badge bg-primary">1</span> MIS Reporting &amp; Business Intelligence
+              </h3>
+              <p class="card-subtitle">IT Project Management, MIS &amp; Business Operations</p>
+              <ul class="bullet-list">
+                <li>Develop and maintain daily, weekly, and monthly management reports</li>
+                <li>Design and maintain project trackers, operational dashboards, and KPI monitoring systems using MS Excel and reporting tools</li>
+                <li>Generate pending activity, task completion, productivity, and performance reports</li>
+                <li>Consolidate data from multiple departments to provide actionable business insights</li>
+                <li>Present project progress, operational performance, and critical updates to senior management, including the CEO and department heads</li>
+                <li>Maintain accurate reporting records and management documentation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="100">
+            <div class="experience-card">
+              <h3 class="card-title">
+                <span class="badge bg-primary">2</span> IT Project Coordination &amp; Management
+              </h3>
+              <p class="card-subtitle">Pre-sales &amp; Post-sales Project Delivery</p>
+              <ul class="bullet-list">
+                <li>Coordinate pre-sales and post-sales projects across different business functions</li>
+                <li>Develop and maintain project plans, activity trackers, milestones, and delivery timelines</li>
+                <li>Monitor project progress and follow up with stakeholders to ensure timely task completion</li>
+                <li>Identify project delays, operational bottlenecks, and implementation risks</li>
+                <li>Coordinate with internal teams to ensure projects are delivered according to defined requirements</li>
+                <li>Track project deliverables and provide regular progress updates to management</li>
+                <li>Monitor project deadlines, deliverables, and pending assignments</li>
+                <li>Ensure transparent communication of project progress and critical issues</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="200">
+            <div class="experience-card">
+              <h3 class="card-title">
+                <span class="badge bg-primary">3</span> Cross-Functional &amp; Stakeholder Coordination
+              </h3>
+              <p class="card-subtitle">HR, Finance, Sales, Purchase, Production, Quality, Operations &amp; Accounts</p>
+              <ul class="bullet-list">
+                <li>Coordinate with HR, Finance, Sales, Purchase, Production, Quality, Operations, and Accounts departments</li>
+                <li>Act as a communication bridge between departmental teams, management, and external technology partners</li>
+                <li>Organize project review meetings and document meeting minutes (MoM)</li>
+                <li>Track departmental action items and follow up with respective department heads for closure</li>
+                <li>Ensure timely communication and resolution of interdepartmental issues</li>
+                <li>Assist senior management with special projects, operational analysis, and technology-driven business improvement initiatives</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="300">
+            <div class="experience-card">
+              <h3 class="card-title">
+                <span class="badge bg-primary">4</span> Software Implementation &amp; Digital Transformation
+              </h3>
+              <p class="card-subtitle">Kylas CRM, RISE – Ultimate Project Manager &amp; CRM, Shopify</p>
+              <ul class="bullet-list">
+                <li>Coordinate CRM implementation and business workflow configuration using <b>Kylas CRM</b></li>
+                <li>Support the implementation and management of ,<b>RISE – Ultimate Project Manager &amp; CRM</b></li>
+                <li>Coordinate with software development teams for application development, enhancements, and technical requirements</li>
+                <li>Maintain software requirement documentation, issue trackers, and development status reports</li>
+                <li>Monitor software development, testing, deployment, and implementation timelines</li>
+                <li>Coordinate User Acceptance Testing (UAT), collect user feedback, and communicate improvement requirements</li>
+                <li>Coordinate with development teams on Shopify and e-commerce website development projects</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="400">
+            <div class="experience-card">
+              <h3 class="card-title">
+                <span class="badge bg-primary">5</span> SOP Development &amp; Process Automation
+              </h3>
+              <p class="card-subtitle">Standard Operating Procedures &amp; Digital Transformation</p>
+              <ul class="bullet-list">
+                <li>Coordinate the development, documentation, and implementation of Standard Operating Procedures (SOPs)</li>
+                <li>Maintain approved process documents, workflow records, and operational guidelines</li>
+                <li>Monitor SOP implementation and follow up with departments for documentation compliance</li>
+                <li>Identify opportunities for process standardisation, workflow optimisation, and automation</li>
+                <li>Support digital transformation initiatives to improve operational efficiency and reduce manual work</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="500">
+            <div class="experience-card">
+              <h3 class="card-title">
+                <span class="badge bg-primary">6</span> Administrative &amp; Management Support
+              </h3>
+              <p class="card-subtitle">Project Documentation &amp; Senior Management Support</p>
+              <ul class="bullet-list">
+                <li>Plan and coordinate project meetings, reviews, and stakeholder discussions</li>
+                <li>Maintain project documentation, approvals, records, and digital files</li>
+                <li>Monitor project deadlines, deliverables, and pending assignments</li>
+                <li>Ensure transparent communication of project progress and critical issues</li>
+                <li>Assist senior management with special projects, operational analysis, and technology-driven business improvement initiatives</li>
+              </ul>
+            </div>
+          </div>
+          
+            <div class="experience-card">
+              <h3 class="card-title">
+                <span class="badge bg-primary">7</span> Video Introduction
+              </h3>
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/k2ULwj6WuNE?si=pk7cVDv7YmkdcMfw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+          </div>
+
+
+
+
+        </div>
+      </div>
+    </section>        
+          <!-- Section Title -->
+
+          
+
+         
+
+        <!-- </section>/Starter Section Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span>
+        </p>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a
+          href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
